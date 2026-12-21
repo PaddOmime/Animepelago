@@ -1,7 +1,7 @@
 # Ideen und Plan
 
 Gemerkte Wünsche und Vorschläge. Erledigtes wandert in den CHANGELOG.
-**1.0 ist veröffentlicht (24.11.2026).** Alles, was bis dahin erledigt wurde, steht im CHANGELOG.
+**1.0 ist veröffentlicht (24.11.2026).** 2.0 ist in Arbeit (Stand im CHANGELOG unter „2.0.0 (in progress)“).
 
 ---
 
@@ -25,39 +25,39 @@ Gemerkte Wünsche und Vorschläge. Erledigtes wandert in den CHANGELOG.
 - [ ] Handy zuerst: große Tipp-Flächen, nichts läuft über den Rand
 - [ ] Profil, Erfolge und Routen übersichtlicher (eigene Seite statt Fenster?)
 - [ ] Hell/Dunkel, Farbenblind-Modus beibehalten; Schrift und Farben festlegen (kleines Design-System)
-- [ ] Party-Seite (Show-Ansicht und Handy) im selben Stil
+- [x] Party-Seite (Show-Ansicht und Handy) im selben Stil
 - [ ] Ablauf: erst Skizzen/Mockups, dann bauen – Bedienung der Archipelago-Verbindung darf sich nicht verschlechtern
 
 
 ### Figuren-Spiele (abgestimmt 26.11.)
-- [ ] **Wer ist das?** (Hauptfeature): Bild verpixelt/Silhouette, wird mit jedem Fehlversuch klarer;
+- [x] **Wer ist das?** (Hauptfeature): Bild verpixelt/Silhouette, wird mit jedem Fehlversuch klarer;
       Tagesrätsel, Endlos, auf Zeit. Bild nur live von AniList, nichts speichern.
   - Text-Hinweise der Reihe nach: Genre → Rolle → Geschlecht → Anime → Anfangsbuchstabe
   - Antwort zählt mit Vor-/Nachname, Spitzname, kleine Tippfehler okay; Vorschläge beim Tippen wie Animedle
-- [ ] **Aus welchem Anime?**: Figur wird gezeigt, Anime nennen (leichter Einstieg)
-- [ ] **Impostor**: 4 Figuren, 3 aus demselben Anime – finde den Impostor (kleine Among-Us-Anspielung im Text, keine fremden Grafiken)
-- [ ] **Animedle-Option** „Anime / Figur raten“ (Characterdle); **Tagesrätsel bleibt Anime**
+- [x] **Aus welchem Anime?**: Figur wird gezeigt, Anime nennen (leichter Einstieg)
+- [x] **Impostor**: 4 Figuren, 3 aus demselben Anime – finde den Impostor (kleine Among-Us-Anspielung im Text, keine fremden Grafiken)
+- [x] **Animedle-Option** „Anime / Figur raten“ (Characterdle); **Tagesrätsel bleibt Anime**
 - [ ] **Wortsalat-Option** „Anime-Titel / Figurenname“
 - [ ] **Figuren-Bingo** als eigener Modus: Felder = Anime, man trägt passende Figuren ein
 - [ ] Bingo: neue Felder rund um Figuren (weibl. Hauptfigur, Name auf S, mehr als 50 Figuren …) – **alles als Optionen**, weiter ausbaubar
 - nicht geplant: Higher or Lower mit Figuren, Japanischer Name, Tabu
 
 ### Party
-- [ ] **Silhouetten-Buzzer**: wer die Figur zuerst erkennt, gewinnt die Runde
+- [x] **Silhouetten-Buzzer**: wer die Figur zuerst erkennt, gewinnt die Runde
 - [ ] **Anime-Draft**: reihum Figuren fürs Team wählen, dann abstimmen; mit Themen (Schwertkämpfer, Nahkämpfer …) – Themen brauchen eigene Daten, später ausbauen
 - [ ] **Blind-Ranking**: Option „Anime / Figuren“
 - [ ] **Wer würde gewinnen?** (Abstimmung, ohne Wertung)
-- [ ] **Pick or Pass** (alle Figuren): Figur ins eigene Team holen oder nicht – Abstimmung (Chat), ohne Wertung;
+- [x] **Pick or Pass** (alle Figuren): Figur ins eigene Team holen oder nicht – Abstimmung (Chat), ohne Wertung;
       optional wechselnde Themen pro Runde (z. B. Strohhut-Crew oder Marine?)
-- [ ] **Smash or Pass** (eigener Modus): **nur Figuren, die im Werk sicher volljährig sind** – braucht Altersangaben
+- [x] **Smash or Pass** (eigener Modus): **nur Figuren, die im Werk sicher volljährig sind** – braucht Altersangaben
       (gleiche Quellenregel: offiziell > Wikidata > Fandom); Figuren ohne gesichertes Alter kommen nicht vor.
       Kein „stell dir vor, sie wäre 18“ für minderjährige Figuren.
 
 ### Archipelago (Waifupelago)
-- [ ] Figuren als **Checks**, Figuren als **Hinweis-Items**, **Charakter-Karten** als Füller mit Album, Ziel **„Erkenne N Figuren“** (Filter Waifu/Husbando/alle)
-- [ ] Option: Figuren eines Anime erst **freigeschaltet, wenn der Anime erraten** ist
+- [x] Figuren als **Checks**, Figuren als **Hinweis-Items**, **Charakter-Karten** als Füller mit Album, Ziel **„Erkenne N Figuren“** (Filter Waifu/Husbando/alle)
+- [x] Option: Figuren eines Anime erst **freigeschaltet, wenn der Anime erraten** ist
 - [ ] Option: Anime **und** Figuren gleichzeitig raten (gemischt)
-- [ ] **Waifupelago** = Option von Animepelago (dieselbe APWorld): `waifupelago: off / on / mixed`
+- [x] **Waifupelago** = Option von Animepelago (dieselbe APWorld): `waifupelago: off / on / mixed`
   - Anzeigename im Client umschaltbar auf **Husbandopelago** (nur der Name)
   - eigene Option `character_gender: [female, male, nonbinary]` (Standard alle; ohne Angabe nur bei „alle“)
 
@@ -68,6 +68,7 @@ Gemerkte Wünsche und Vorschläge. Erledigtes wandert in den CHANGELOG.
 - [ ] **Mehrere oder unklare Angaben werden IMMER von Hand geprüft** (`raw/figuren_pruefen.tsv`), erst dann ins Spiel
 - [ ] **Nebenfiguren bleiben drin**, kommen aber seltener dran: sanfte Gewichtung nach Bekanntheit
       (Wikidata: Anzahl Wikipedia-Artikel; später evtl. AniList-Rolle live)
+- [x] Datenstand (21.12.): aniSearch hat Figuren für 1.877 Anime (bisher 844 mit Figuren), aber keine Bilder
 - [x] Datenstand (25.11.): ~18.000 Figuren; Top 300: 69 % mit Figuren; Geschlecht bei 55 %; 145 zu prüfen → Lücken mit Fandom füllen
 
 ### Glossar / Lexikon (Profil)
@@ -81,11 +82,11 @@ Gemerkte Wünsche und Vorschläge. Erledigtes wandert in den CHANGELOG.
 - [ ] neue Erfolge für Charakter-Spiele; eventuell eine 8. Route (z. B. „Isekai-Held“ oder „Idol“)
 
 ### Daten (zuerst klären!)
-- [ ] **Abdeckung zählen:** Für wie viele unserer ~1.900 Anime gibt es brauchbare Figuren-Daten?
+- [x] **Abdeckung zählen:** Für wie viele unserer ~1.900 Anime gibt es brauchbare Figuren-Daten?
 - [ ] **Quellen** (Lizenz beachten, nichts Fremdes ungeprüft speichern):
   - **Wikidata** (CC0): Figuren-Listen je Anime, oft mit Geschlecht – frei nutzbar
-  - **aniSearch**: Figuren mit Namen in 6 Sprachen und Synchro-Status – **Anfrage per Mail läuft/geplant**
-    (api@anisearch.com), erst nach Zustimmung nutzen
+  - **aniSearch**: Figuren mit Namen in 6 Sprachen und Synchro-Status – **Zugang erteilt (21.12.2026)**, Token liegt in `offline/anisearch_key.txt`;
+    Titel und Synchro sind eingebaut, Figuren geholt (noch ohne Bilder)
   - **AniList**: Rolle, Beliebtheit, Bilder – wie bisher nur **live** im Browser laden, nicht speichern
   - **Fandom** (CC BY-SA): Lücken füllen, dann mit Quellenangabe und die Liste getrennt unter CC BY-SA
 - [ ] Bilder **nie** im Repo speichern, nur live von der Quelle anzeigen
@@ -95,7 +96,7 @@ Gemerkte Wünsche und Vorschläge. Erledigtes wandert in den CHANGELOG.
 - [ ] **Hinweis-Karten** „Errate den Anime an Ort, Waffe, Aussehen …“: Text-Hinweise für die Top 300 (von schwer nach leicht),
       von Paddo & Co. gegengelesen
 - [ ] **Quiz-Editor** für eigene Runden (Bild-Links, in Firebase gespeichert; keine fremden Bilder speichern)
-- [ ] Bingo-Kategorie „Hat eine deutsche Synchro“ (braucht aniSearch-Daten)
+- [x] Bingo-Kategorie „Hat eine deutsche Synchro“ (braucht aniSearch-Daten)
 - [ ] Später: echte Konten über Firebase Authentication (Profil-Datei hochladen, Format steht schon in docs/PROFIL_FORMAT.md)
 
 ## 3.0 – Openings 🎵

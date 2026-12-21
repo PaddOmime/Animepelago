@@ -4,6 +4,17 @@ Animepelago is a free, non-commercial fan project by **paddomime**.
 It is not affiliated with, endorsed or sponsored by any of the services, companies or projects below.
 All anime titles, cover images, logos and other media belong to their respective owners.
 
+## 💙 Special thanks: aniSearch
+
+A huge thank you to **[aniSearch](https://www.anisearch.de)**, Germany's biggest anime database,
+for kindly giving Animepelago free access to their API.
+aniSearch provides anime titles in many languages, characters and their voice actors, and the dubbing status.
+
+- Website: <https://www.anisearch.de>
+- API: <https://api.anisearch.com>
+- Used with kind permission of aniSearch.
+- aniSearch is a community database: if you spot something missing, you can help improve it there.
+
 ## Contributors
 1. **paddomime**: creator
 2. **Pulpup**: testing
@@ -27,6 +38,7 @@ Logo images for the silhouette hints.
 - <https://www.themoviedb.org>
 - This product uses the TMDB API but is not endorsed or certified by TMDB.
 - Logo images are loaded directly from TMDB's servers and are not stored in this repository.
+
 ## Services
 
 ### Firebase Realtime Database (Google)

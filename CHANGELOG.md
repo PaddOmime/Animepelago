@@ -1,5 +1,35 @@
 # Changelog
 
+## 2.0.0 (in progress)
+
+Characters arrive! This version is being tested; things may still change before the release.
+
+### New look
+- **New start page** with big tiles (Archipelago, Offline, Mini games, Party, Profile), a side bar and the new "Night Arcade" colours. Mini games are shown as cards.
+- **Favourite colour** in the profile: colours all highlights of the page (buttons, tiles, progress).
+- The party page uses the same style and layout (header with Back, start and game tiles, options folded away).
+- The old preview addresses (`index_2.0.html`, `party_2.0.html`) now lead to the main pages.
+
+### Character games (new)
+- **Who is it?** A character appears pixelated and gets clearer with every miss. Guess the name – or the anime. Daily puzzle, endless and 2 minutes on the clock.
+- **Impostor:** four characters, three of them share an anime – find the Impostor.
+- **Characterdle:** guess the character with profile hints (gender, hair, eyes, species, age, height, status, anime, year).
+- **Party: Silhouette Buzzer** (the first to recognise the character wins the round) and **Pick or Pass / Smash or Pass** (Smash or Pass only uses characters who are clearly adults in their work).
+- Character pictures load live from AniList and the Fandom wikis; nothing is stored. Characters without a working picture are skipped.
+
+### Waifupelago (Archipelago)
+- **Characters as checks:** after guessing an anime you can guess its characters. Options `character_rarity`, `character_max` and `character_gender`; items **Progressive Rarity** and **Characters: <Genre>**. The client can show the name **Husbandopelago** instead.
+- **Waifupelago Only:** anime are open from the start and only characters are collected.
+- **New goals:** guess N characters (`character_goal`) and **Big 3 + Daddy** (beat four boss characters; a boss opens with a "Characters: <Genre>" of its anime and all Progressive Rarity, and can't be skipped).
+- Characters appear as cards in the game window, with suggestions from that anime only and names in any order; the next character is loaded in the background.
+- Also works in **offline Archipelago** mode.
+- APWorld version **2.0.0** (manifest for Archipelago 0.6.9 / 0.7).
+
+### aniSearch (new data source)
+- **Special thanks to [aniSearch](https://www.anisearch.de)** for free access to their database!
+- **Official titles in German, Spanish, French and Italian** for many more anime. They are shown in your title language and count as answers.
+- **New Bingo category "Dub":** e.g. "🇩🇪 German dub" – anime with a finished dub in German, English, Spanish, French or Italian (also in the party Bingo).
+
 ## 1.0.0
 
 The first full release. Thanks to everyone who playtested!

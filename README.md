@@ -11,6 +11,8 @@ Archipelago mode, offline mode, mini games (Hangman, Word Salad, Animedle with a
 
 **Status:** beta. Things may still change between versions.
 
+> 💙 **Special thanks to [aniSearch](https://www.anisearch.de)**, Germany's biggest anime database, for kindly giving Animepelago free access to their data (titles in many languages, characters and dubbing info). Check them out and help keep their database up to date!
+
 ---
 
 ## How it works
@@ -109,6 +111,8 @@ Covers, studios, episode counts and related entries are loaded **live from AniLi
 
 ## Credits
 
+💙 Big thanks to **[aniSearch](https://www.anisearch.de)** for supporting Animepelago with their anime database.
+
 See [CREDITS.md](CREDITS.md). Animepelago is a free fan project. It is **not affiliated with** AniList, Archipelago or any anime studio or publisher. All anime titles, images and other media belong to their respective owners.
 
 ## License
@@ -159,5 +163,7 @@ Die Items und Optionen sind oben in der englischen Tabelle erklärt.
 Mitgeliefert wird nur eine kleine Liste: AniList-IDs, Titel, Genres und Beliebtheit. Cover, Studios, Folgen und Teile lädt der Client **live von AniList** und speichert sie in deinem Browser, Logos kommen von TMDB. Profile und Rekorde bleiben in deinem Browser. Der Client spricht nur mit deinem Archipelago-Server, AniList und TMDB – dazu mit dem Twitch-Chat (nur lesend), wenn du die Twitch-Integration einschaltest, und mit der Party-Datenbank (Firebase), wenn ihr Party-Spiele online spielt. Party-Räume enthalten nur den Raum-Code, die eingegebenen Namen und eure Antworten.
 
 ### Hinweis
+
+💙 Ein großes Dankeschön an **[aniSearch](https://www.anisearch.de)**, Deutschlands größte Anime-Datenbank, die Animepelago kostenlos Zugang zu ihren Daten gibt (Titel in vielen Sprachen, Figuren und Synchro-Infos). Schaut gern vorbei und helft mit, die Datenbank aktuell zu halten!
 
 Animepelago ist ein kostenloses Fanprojekt und **nicht verbunden mit** AniList, Archipelago oder Anime-Studios und -Verlagen. Alle Titel, Bilder und Medien gehören den jeweiligen Rechteinhabern. Quellen und Lizenzen: [CREDITS.md](CREDITS.md).
