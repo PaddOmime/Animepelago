@@ -23,11 +23,14 @@ Characters arrive! This version is being tested; things may still change before 
 - **New goals:** guess N characters (`character_goal`) and **Big 3 + Daddy** (beat four boss characters; a boss opens with a "Characters: <Genre>" of its anime and all Progressive Rarity, and can't be skipped).
 - Characters appear as cards in the game window, with suggestions from that anime only and names in any order; the next character is loaded in the background.
 - Also works in **offline Archipelago** mode.
-- APWorld version **2.0.0** (manifest for Archipelago 0.6.9 / 0.7).
+- When you connect for the first time, the client shows **"You start with: ..."**.
+- APWorld version **2.0.0** (for Archipelago 0.6.8 and newer, manifest ready for 0.7).
 
 ### aniSearch (new data source)
 - **Special thanks to [aniSearch](https://www.anisearch.de)** for free access to their database!
 - **Official titles in German, Spanish, French and Italian** for many more anime. They are shown in your title language and count as answers.
+- **Many more characters:** 1,739 anime (before: 844) now have characters.
+- **Voice actors as hints** in Who is it? and as a column in Characterdle.
 - **New Bingo category "Dub":** e.g. "🇩🇪 German dub" – anime with a finished dub in German, English, Spanish, French or Italian (also in the party Bingo).
 
 ## 1.0.0

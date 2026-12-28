@@ -27,6 +27,7 @@ Anime list, titles, genres, target audience (demographic tags), popularity, and 
 - API: <https://docs.anilist.co>
 - Used under the AniList API Terms of Use (free, non-commercial use). Animepelago is an unofficial project and not affiliated with AniList.
 - Cover images are loaded directly from AniList's servers and are not stored in this repository.
+- Gender of many characters, only taken over when anime, name and Japanese voice actor (or Japanese name) match.
 
 ### Wikidata
 Anime titles in additional languages.
